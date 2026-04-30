@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ── Islamic Onboarding Light Mode (Parchment) ────────────── */
+    --background:         #F5EFE3;
+    --surface:            #EDE6D4;
+    --surface-2:          #E0D5BF;
+
+    --primary:            #C9A84C;
+    --primary-foreground: #1A1208;
+
+    --accent:             #C9A84C;
+    --accent-foreground:  #1A1208;
+    --accent-soft:        rgba(201,168,76,0.18);
+    --accent-glow:        #E8CC80;
+
+    --muted:              #E8E0CC;
+    --muted-foreground:   #8B7D65;
+
+    --subtle:             #F0E8D5;
+    --subtle-foreground:  #A69070;
+
+    --border:             rgba(201,168,76,0.22);
+    --eyebrow:            #8B6914;
+
+    --shadow-glow:        0 8px 32px rgba(201,168,76,0.35);
+  }
+}
